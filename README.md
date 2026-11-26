@@ -1,7 +1,6 @@
-<div align="center">
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/readme-header-dark.svg"><img src="assets/readme/readme-header-light.svg" width="880" alt="AI Personalization for Gen Z News: control over personalization, not less of it."></picture></p>
 
-# 📰 AI Personalization for Gen Z News
-### Turning a "black box" news feed into a trustworthy co-pilot
+<div align="center">
 
 **AI Product Strategy · Consumer Insights** · Externship project · Aug 2025 – Oct 2025
 
@@ -10,6 +9,29 @@
 [![MBA Portfolio](https://img.shields.io/badge/Portfolio-View-6E40C9?style=flat&logo=github&logoColor=white)](https://github.com/LashawnFofung/MBA-IT-Management-Portfolio)
 
 </div>
+
+## Quick Tour
+
+Green cards are research. Coral cards are the insight and the features.
+
+<table>
+<tr>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-01-frame-dark.svg"><img src="assets/readme/card-01-frame-light.svg" width="420" alt="Frame: Jobs To Be Done. Research."></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-02-survey-dark.svg"><img src="assets/readme/card-02-survey-light.svg" width="420" alt="Survey: 19 eligible responses. Research."></picture></td>
+</tr>
+<tr>
+<td><a href="#what-we-learned"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-03-what-we-learned-dark.svg"><img src="assets/readme/card-03-what-we-learned-light.svg" width="420" alt="What We Learned: Control, and knowing why. Insight."></picture></a></td>
+<td><a href="#personas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-04-personas-dark.svg"><img src="assets/readme/card-04-personas-light.svg" width="420" alt="Personas: Four Gen Z personas. Research."></picture></a></td>
+</tr>
+<tr>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-05-transparency-x-ray-dark.svg"><img src="assets/readme/card-05-transparency-x-ray-light.svg" width="420" alt="Transparency X-Ray: Why you see this story. Feature."></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-06-length-toggles-dark.svg"><img src="assets/readme/card-06-length-toggles-light.svg" width="420" alt="Length Toggles: Short or deep, your call. Feature."></picture></td>
+</tr>
+<tr>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-07-format-prioritization-dark.svg"><img src="assets/readme/card-07-format-prioritization-light.svg" width="420" alt="Format Prioritization: Text, audio or video first. Feature."></picture></td>
+<td><a href="#success-metrics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-08-success-metrics-dark.svg"><img src="assets/readme/card-08-success-metrics-light.svg" width="420" alt="Success Metrics: A target for each feature. Metric."></picture></a></td>
+</tr>
+</table>
 
 ---
 
@@ -146,3 +168,6 @@ Gen Z expects Spotify-level personalization. News apps feel generic, and the AI 
 
 </div>
 
+---
+
+<p align="center"><sub>Built by Lashawn Fofung · LF™ · Learn. Apply. Grow. Repeat.</sub></p>
